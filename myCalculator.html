@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+		</head>
+		<body>
+			<h1>My Calculator</h1>
+			<p>Number One:<br/><input type="number" id="topValue" /></p>
+			<p>Number Two:<br/><input type="number" id="bottomValue" /></p>
+			<p><button type = "button" onclick="add()">+</button>
+				<button type = "button" onclick = "minus()">-</button>
+				<button type = "button" onclick = "multiply()">×</button>
+				<button type = "button" onclick = "divide()">/</button></p>
+			<input type = "number" id="result" style="background-color:lightgreen" disabled placeholder="result"/>
+		</body>
+		<script>
+			
+			function add(){
+				var topNum = Number(document.getElementById("topValue").value);
+				var bottomNum = Number(document.getElementById("bottomValue").value);
+				var result = (topNum + bottomNum);
+				document.getElementById("result").value = result;
+				
+			}
+			function minus(){
+				var topNum = Number(document.getElementById("topValue").value);
+				var bottomNum = Number(document.getElementById("bottomValue").value);
+				var result = (topNum - bottomNum);
+				document.getElementById("result").value = result;
+				
+			}
+			function multiply(){
+				var topNum = Number(document.getElementById("topValue").value);
+				var bottomNum = Number(document.getElementById("bottomValue").value);
+				var result = (topNum*bottomNum);
+				document.getElementById("result").value = result;
+				
+			}
+			function divide(){
+				var topNum = Number(document.getElementById("topValue").value);
+				var bottomNum = Number(document.getElementById("bottomValue").value);
+				if(bottomNum === 0){
+					alert("Cannot divide by zero!");
+					return;
+					}
+				var result = (topNum/bottomNum);
+				document.getElementById("result").value = result;
+				
+			}
+		</script>
+	</html>
